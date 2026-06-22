@@ -1,0 +1,245 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.grids-items {
+  /* width: 200px;
+    height: 300px; */
+  padding: 90pxpx;
+  background-color: red;
+}
+#item1 {
+  /* grid-column-start: 1;
+    grid-column-end: 3;
+    grid-column: 1 / span 3;
+    grid-row-start: 1;
+    grid-row-end: 3; */
+  grid-row: 1 / span 2;
+}
+.grid-container {
+  /* width: 100%; */
+  background-color: blueviolet;
+  width: 100%;
+  height: 200vh;
+  display: grid;
+  grid-template-columns: auto auto auto;
+  /* column-gap: 20px;
+    row-gap: 20px; */
+  gap: 20px 30px;
+  /* gap: row gap and column gap;
+    justify-content: end;
+    align-content: end; */
+  place-content: start end;
+  /* place-content: align content and justify content;
+    grid-template-rows: 90px 200px;*/
+}
+.container {
+  background-color: aqua;
+  padding: 5px;
+  display: grid;
+  gap: 5px;
+  grid-template-areas: "myHeader myHeader . . .";
+}
+.container div {
+  background-color: chocolate;
+  border: 1px solid gold;
+  color: yellowgreen;
+  font-size: 30px;
+  padding: 10px;
+  text-align: center; 
+}
+.item1 {
+  grid-area: myHeader;
+}
+.container-two {
+  display: grid;
+  background-color: burlywood;
+  gap: 5px;
+  grid-template-areas: "header header header header header" "menu main main main right" "menu footer footer footer right";
+}
+.itemone {
+  grid-area: header;
+}
+.itemtwo {
+  grid-area: menu;
+}
+.itemthree {
+  grid-area: main;
+}
+.itemfour {
+  grid-area: right;
+}
+.itemfive {
+  grid-area: footer;
+}
+.container-two div {
+  background-color: turquoise;
+  border: 1px solid black;
+  color: #000;
+  font-size: 30px;
+  padding: 10px;
+  text-align: center;
+}
+.translate {
+  width: 200px;
+  height: 200px;
+  background-color: blueviolet;
+  transform: translate(30px, 50px);
+}
+.translate-hover {
+  width: 200px;
+  height: 200px;
+  background-color: brown;
+}
+.translate-hover:hover {
+  transform: translate(60px, 70px);
+}
+.rotate {
+  width: 200px;
+  height: 200px;
+  background-color: plum;
+  transform: rotate(45deg);
+}
+.scale {
+  width: 200px;
+  height: 200px;
+  background-color: seagreen;
+}
+.scale:hover {
+  transform: scale(0.2);
+}
+.axis {
+  width: 200px;
+  height: 200px;
+  background-color: gold;
+}
+.axis:hover {
+  transform: scale(1.2);
+  box-shadow: 2px 3px 5px firebrick;
+}
+.skew {
+  width: 200px;
+  height: 200px;
+  background-color: orange;
+  transform: skew(20deg, 10deg);
+}
+.matrix {
+  width: 200px;
+  height: 200px;
+  background-color: brown;
+  /* transform: matrix(scaleX(), skewX(), skewY(), scaleY(), transformX(), translateY(),); */
+}
+.matrix:hover {
+  transform: matrix(3, -0.3, 0, 1, 0, 0);
+}
+.transition {
+  width: 200px;
+  height: 200px;
+  background-color: tomato;
+  transition-property: width;
+  transition-duration: 5s;
+  transition-delay: 2s;
+  transition-timing-function: ease-out;
+}
+.transition:hover {
+  width: 100%;
+}
+.mixed {
+  width: 200px;
+  height: 200px;
+  background-color: burlywood;
+  transition:
+    width 2s,
+    height 3s,
+    transform 4s linear,
+    background-color 4s ease-out;
+}
+.mixed:hover {
+  width: 200px;
+  height: 200px;
+  transform: rotate(360deg);
+  background-color: #378896;
+  border-radius: 100%;
+}
+#thing {
+  position: relative;
+  border: 1px solid red;
+  /* visibility: visible;
+  position: relative; */
+}
+.thing:hover + .dropdown{
+  display: block;
+}
+#thing a{
+  text-decoration: none;
+}
+.dropdown{
+  width: 150px;
+  height: 200px;
+  border-top: 3px solid darkblue;
+  position: absolute;
+  top: 60px;
+  /* visibility: hidden; */
+  display: none;
+}
+.items{
+  display: flex;
+  flex-direction: column;
+}
+.nav{
+  display: flex;
+  gap: 90px;
+
+}
+.animation{
+  width: 200px;
+  height: 200px;
+  background-color: red;
+  animation-name: abbey;
+  animation-duration: 20s;
+}
+.new-anime{
+  width: 200px;
+  height: 200px;
+  background-color: gray;
+  animation-name: jimi;
+  animation-duration: 20s;
+  animation-delay: 2s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease;
+  animation-fill-mode: forwards;
+  /* animation-direction: reverse; */
+  animation: name duration timing-function delay iteration-count direction fill-mode;
+}
+@keyframes abbey{
+  from{
+    background-image: url("./assets/image/FB_IMG_1741194466706.jpg");
+  }
+  to{
+    background-color: aquamarine;
+  }
+}
+@keyframes jimi{
+  0%{
+    background-color: hsla(hue, saturation, lightness, alpha);
+    width: 150px;
+  }
+  25%{
+    background-color: darkorange;
+    width: 175px;
+  }
+  50%{
+    background-color: chocolate;
+    width: 300px;
+    transform: rotate(360deg);
+  }
+  75%{
+    background-color: salmon;
+    width: 250px;
+  }
+  100%{
+    background-color: magenta;
+    width: 200px;
+  }
+}

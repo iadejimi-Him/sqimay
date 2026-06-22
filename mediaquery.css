@@ -1,0 +1,59 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+body{
+    background-color: black;
+    background-image: url("./assets/image/FB_IMG_1741194466706.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: aqua;
+}
+.right a{
+    margin-left: 30px;
+    text-decoration: none;
+    color: aliceblue;
+}
+nav button{
+    display: none;
+}
+/* section{
+    display: flex;
+    gap: 10px;
+    overflow: auto; 
+}*/
+section div{
+    width: 100px;
+    height: 100px;
+    background-color: brown;
+}
+@media  (max-width: 414px) {
+    nav button{
+        display: block;
+    }
+    .right{
+        display: none;
+    }
+}
+@supports (display: flex){
+    section{
+        display: flex;
+        gap: 10px;
+        overflow: auto;
+    }
+}
+@media print {
+    body{
+        background-color: antiquewhite;
+    }
+    nav{
+        display: none;
+    }
+}

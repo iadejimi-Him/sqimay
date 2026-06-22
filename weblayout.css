@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+.float{
+    width: 400px;
+    height: 400px;
+    border: 1px solid green;
+
+}
+img{
+    float: right;
+}
+.beside{
+    margin-top: 90px;
+}
+.beside div{
+    float: left;
+    padding: 15;
+}
+.div1{
+    background-color: brown;
+}
+.div2{
+    background-color: burlywood;
+}
+.div3{
+    background-color: blueviolet;
+}
+table{
+    /* border: 1px solid black;
+    border-collapse: collapse
+    border-collapse: separate;
+    border-spacing: 10px;*/
+    padding: 15px; 
+    
+}
+table{
+   width: 100%;
+   border-collapse: collapse;
+
+}
+
+td{
+    height: 90px;
+    text-align: end;
+    vertical-align: middle;
+}
+
+th,
+td{
+    padding: 15px;
+    border-top: 1px solid black;
+   /* border-collapse: collapse;*/
+    
+}
+tr:hover{
+    background-color: red;
+
+}
+tr:nth-child{
+    background-color: gray;
+}
+span.a{
+
+    /*padding-bottom: 20px;*/
+    margin-bottom: 20px;
+    margin-top: 20px;
+    margin-right: 20ppx;
+    display: inline;
+    border: 1px solid rebeccapurple;
+}
+
+span.b{
+    
+    border: 1px solid rebeccapurple;
+    display: inline-block;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    margin-right: 20px; 
+}
+
+span.c{
+    display: block;
+    border: 1px solid yellow;
+}
+.none{
+   /* display: none;*/
+    visibility: hidden;
+}
+.display img{
+    width: 200px;
+}
+.display{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+

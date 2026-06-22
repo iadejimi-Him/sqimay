@@ -1,0 +1,77 @@
+* {
+  margin: 0;
+  padding: o;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  height: 200vh;
+}
+
+.static {
+  background-color: red;
+  width: 200px;
+  height: 200px;
+  position: static;
+  top: 100px;
+}
+
+.relative {
+  background-color: blue;
+  width: 200px;
+  height: 200px;
+  position: relative;
+  top: 100px;
+}
+
+.absolute {
+  background-color: brown;
+  width: 200px;
+  height: 400px;
+  position: absolute;
+  /* left: 100px; */
+}
+.fixed {
+  background-color: green;
+  position: fixed;
+  width: 100%;
+  height: 50px;
+}
+
+.sticky {
+  background-color: black;
+  position: sticky;
+  width: 200px;
+  height: 50px;
+  top: 10px;
+}
+
+.container {
+  margin-top: 500px;
+  background-color: yellowgreen;
+  width: 100%;
+  display: flex;
+  /* flex-direction: row column row-reverse column-reverse; */
+  flex-wrap: wrap;
+  justify-content: center;
+  align-content: center;
+}
+.one {
+  background-color: chartreuse;
+  padding: 15px;
+  width: 70px;
+  height: 70px;
+  border: 1px solid yellow;
+}
+
+.align {
+  background-color: aqua;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.two {
+  background-color: brown;
+}
